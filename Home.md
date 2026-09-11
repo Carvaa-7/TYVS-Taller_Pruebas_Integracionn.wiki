@@ -1,6 +1,6 @@
 # Inicio
 
-## Registraduría — Taller de Pruebas de Integración y Sistema
+## Registraduría Taller de Pruebas de Integración y Sistema
 
 **Registraduría** es un sistema pequeño que simula el registro de votantes: recibe los datos de una persona, valida si es elegible para votar (viva, mayor de edad, con un id válido y no registrada previamente) y persiste el resultado. Un segundo servicio, **certificados**, consulta a Registraduría para saber si puede emitir un certificado de votación para una persona dada.
 
