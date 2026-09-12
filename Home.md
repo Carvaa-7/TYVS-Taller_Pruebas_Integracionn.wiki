@@ -12,19 +12,23 @@ El proyecto sigue **arquitectura limpia**: el dominio y las reglas de negocio no
 
 ### Qué vas a encontrar en este Wiki
 
+El proyecto sigue **arquitectura limpia**: el dominio y las reglas de negocio no dependen de Spring, HTTP ni JDBC — son esos detalles los que dependen del dominio. Esto es lo que permite probar la misma regla de negocio con un mock, con H2, o con PostgreSQL real, sin cambiar una línea del caso de uso. Ver la página **[Arquitectura limpia](3.-Arquitectura-limpia)** para el detalle.
+
+### Qué vas a encontrar en este Wiki
+
 | Página | Contenido |
 |---|---|
-| [Tipos de pruebas](Tipos-de-pruebas) | Unitaria vs integración vs sistema: qué verifica cada una y cuándo usarlas |
-| [Arquitectura limpia](Arquitectura-limpia) | Las 4 capas del proyecto y cómo se relacionan |
-| [Pruebas de Integración con H2](Pruebas-de-Integracion-con-H2) | Por qué H2, ejemplo AAA, casos cubiertos |
-| [Pruebas con Mockito](Pruebas-con-Mockito) | Dobles de prueba, when/verify/never |
-| [Pruebas de Sistema HTTP](Pruebas-de-Sistema-HTTP) | TestRestTemplate, endpoints y respuestas |
-| [Testcontainers y divergencia H2/PostgreSQL](Testcontainers-y-divergencia) | Por qué H2 no basta, ejemplo real de divergencia |
-| [Contract Testing con Pact](Contract-Testing-con-Pact) | El problema que resuelve, flujo consumidor→proveedor |
-| [Cobertura JaCoCo](Cobertura-JaCoCo) | Cobertura real por paquete |
-| [Matriz de pruebas](Matriz-de-pruebas) | Los 34 casos de prueba, con entrada/salida esperada |
-| [Gestión de defectos](Gestion-de-defectos) | El defecto detectado, con evidencia |
-| [Conclusiones y reflexión](Conclusiones-y-reflexion) | Reflexión final del taller |
+| [Tipos de pruebas](2.-Tipos-de-pruebas) | Unitaria vs integración vs sistema: qué verifica cada una y cuándo usarlas |
+| [Arquitectura limpia](3.-Arquitectura-limpia) | Las 4 capas del proyecto y cómo se relacionan |
+| [Pruebas de Integración con H2](4.-Pruebas-de-Integración-con-H2) | Por qué H2, ejemplo AAA, casos cubiertos |
+| [Pruebas con Mockito](5.-Pruebas-con-Mockito) | Dobles de prueba, when/verify/never |
+| [Pruebas de Sistema HTTP](6.-Pruebas-de-Sistema-HTTP) | TestRestTemplate, endpoints y respuestas |
+| [Testcontainers y divergencia H2/PostgreSQL](7.-Testcontainers-y-divergencia-H2-PostgreSQL) | Por qué H2 no basta, ejemplo real de divergencia |
+| [Contract Testing con Pact](8.-Contract-Testing-con-Pact) | El problema que resuelve, flujo consumidor→proveedor |
+| [Cobertura JaCoCo](9.-Cobertura-JaCoCo) | Cobertura real por paquete |
+| [Matriz de pruebas](10.-Matriz-de-Pruebas-—-Registraduría) | Los 34 casos de prueba, con entrada/salida esperada |
+| [Gestión de defectos](11.-Registro-de-Defectos-—-Taller-de-Pruebas-de-Integración-y-Sistema) | El defecto detectado, con evidencia |
+| [Conclusiones y reflexión](12.-Conclusiones-y-reflexión) | Reflexión final del taller |
 
 ### Integrantes
 
