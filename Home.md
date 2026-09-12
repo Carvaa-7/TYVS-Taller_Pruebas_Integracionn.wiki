@@ -6,11 +6,8 @@
 
 El propósito de este taller no es el dominio en sí (es deliberadamente simple), sino usarlo como caso de estudio para practicar **los distintos niveles de prueba automatizada**: unitarias con dobles de prueba, de integración contra una base de datos real, de sistema a través de HTTP, contract testing entre dos servicios, y pruebas contra un motor de base de datos productivo con Testcontainers.
 
-### Arquitectura en una frase
 
-El proyecto sigue **arquitectura limpia**: el dominio y las reglas de negocio no dependen de Spring, HTTP ni JDBC — son esos detalles los que dependen del dominio. Esto es lo que permite probar la misma regla de negocio con un mock, con H2, o con PostgreSQL real, sin cambiar una línea del caso de uso. Ver la página **[Arquitectura limpia](Arquitectura-limpia)** para el detalle.
-
-### Qué vas a encontrar en este Wiki
+### Arquitectura limpia
 
 El proyecto sigue **arquitectura limpia**: el dominio y las reglas de negocio no dependen de Spring, HTTP ni JDBC — son esos detalles los que dependen del dominio. Esto es lo que permite probar la misma regla de negocio con un mock, con H2, o con PostgreSQL real, sin cambiar una línea del caso de uso. Ver la página **[Arquitectura limpia](3.-Arquitectura-limpia)** para el detalle.
 
